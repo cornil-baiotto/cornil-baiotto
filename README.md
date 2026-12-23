@@ -1,6 +1,6 @@
-<h2 align="center">Carla Cornil-Baïotto</h2>
+<h1 align="center">Carla Cornil-Baïotto</h1>
 <p align="center">
-  Astrophysics PhD student at Universidad de Valparaíso, Chile<br>
+  Astrophysics PhD student • Universidad de Valparaíso • Chile<br>
   <a href="mailto:carla.cornil@postgrado.uv.cl">carla.cornil@postgrado.uv.cl</a></p>
 <p align="center">
   <a href="https://scixplorer.org/search?q=orcid%3A0009-0008-4494-1642"><img alt="SciX" src="https://img.shields.io/badge/ADS SciX-Publications-2c3e50"></a>
