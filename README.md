@@ -1,4 +1,4 @@
-<h1 align="center">Carla Cornil-Baïotto</h1>
+<h2 align="center">Carla Cornil-Baïotto</h2>
 <p align="center">
   Astrophysics PhD student • Universidad de Valparaíso • Chile<br>
   <a href="mailto:carla.cornil@postgrado.uv.cl">carla.cornil@postgrado.uv.cl</a></p>
